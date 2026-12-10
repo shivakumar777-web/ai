@@ -1,5 +1,12 @@
 # @ai-sdk/otel
 
+## 1.0.195
+
+### Patch Changes
+
+- 7889526: fix(otel): map `ai.harness` operationId to `invoke_agent` for `gen_ai.operation.name`
+  - ai@7.1.4
+
 ## 1.0.194
 
 ### Patch Changes

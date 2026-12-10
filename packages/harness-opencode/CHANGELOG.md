@@ -1,5 +1,12 @@
 # @ai-sdk/harness-opencode
 
+## 1.0.210
+
+### Patch Changes
+
+- 2d7c64f: Disable automatic external skill discovery in restrictive permission modes and enforce approval rules for skill and todo tool calls.
+  - @ai-sdk/harness@1.0.206
+
 ## 1.0.209
 
 ### Patch Changes

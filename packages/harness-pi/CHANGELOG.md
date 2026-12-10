@@ -1,5 +1,12 @@
 # @ai-sdk/harness-pi
 
+## 1.0.210
+
+### Patch Changes
+
+- c1656f8: fix(harness-pi): match `fileToolPathPolicy.deniedRoots` using filesystem identity (`-ef` / `find -samefile`) and folded missing-path checks on case-insensitive and Unicode-normalizing filesystems
+  - @ai-sdk/harness@1.0.206
+
 ## 1.0.209
 
 ### Patch Changes
